@@ -65,7 +65,7 @@
         <assertj.version>3.25.3</assertj.version>
         <mockito.version>5.23.0</mockito.version>
 
-        <compiler.plugin.version>3.13.0</compiler.plugin.version>
+        <compiler.plugin.version>3.15.0</compiler.plugin.version>
         <surefire.plugin.version>3.5.6</surefire.plugin.version>
         <failsafe.plugin.version>3.2.5</failsafe.plugin.version>
         <shade.plugin.version>3.5.3</shade.plugin.version>
