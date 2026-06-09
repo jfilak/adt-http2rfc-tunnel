@@ -57,9 +57,7 @@
         <slf4j.version>2.0.13</slf4j.version>
         <logback.version>1.5.33</logback.version>
         <jackson.version>2.21.3</jackson.version>
-        <!--
-        <sapjco.version>3.1.10</sapjco.version>
-        -->
+        <sapjco.version>3.1.13</sapjco.version>
 
         <junit.version>6.1.0</junit.version>
         <assertj.version>3.25.3</assertj.version>
@@ -103,21 +101,15 @@
             Download it from the SAP Support Portal and install it into your
             local Maven repository before building, for example:
 
-            mvn install:install-file \
-                -Dfile=sapjco3.jar \
-                -DgroupId=com.sap.conn.jco \
-                -DartifactId=sapjco3 \
-                -Dversion=3.1.10 \
-                -Dpackaging=jar
+            mvn install:install-file -Dfile=sapjco3.jar -DgroupId=com.sap.conn -DartifactId=jco -Dversion=3.1.13 -Dpackaging=jar
         -->
-        <!--
+
         <dependency>
-            <groupId>com.sap.conn.jco</groupId>
-            <artifactId>sapjco3</artifactId>
+            <groupId>com.sap.conn</groupId>
+            <artifactId>jco</artifactId>
             <version>${sapjco.version}</version>
             <scope>provided</scope>
         </dependency>
-        -->
 
         <dependency>
             <groupId>io.javalin</groupId>

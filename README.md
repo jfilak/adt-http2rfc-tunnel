@@ -30,10 +30,10 @@ extract it, and install the JAR into your local Maven repository:
 
 ```bash
 mvn install:install-file \
-    -Dfile=sapjco3.jar \
-    -DgroupId=com.sap.conn.jco \
-    -DartifactId=sapjco3 \
-    -Dversion=3.1.10 \
+    -Dfile=sapjco3.jar\
+    -DgroupId=com.sap.conn \
+    -DartifactId=jco \
+    -Dversion=3.1.13 \
     -Dpackaging=jar
 ```
 
@@ -53,7 +53,12 @@ The shaded runnable JAR is produced at
 ## Run
 
 ```bash
-HTTP2RFC_PORT=8080 java -jar target/adt-http2rfc-tunnel-0.1.0-SNAPSHOT.jar
+export SAP_ASHOST=...
+export SAP_SYSNR=...
+export SAP_CLIENT=...
+export SAP_USER=...
+export SAP_PASSWD=...
+HTTP2RFC_PORT=8080 java -cp "sapjco3.jar:target/adt-http2rfc-tunnel-0.1.0-SNAPSHOT.jar" io.github.jfilak.adt.http2rfc.Application
 ```
 
 Verify the server is up:
