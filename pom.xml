@@ -68,7 +68,7 @@
         <failsafe.plugin.version>3.2.5</failsafe.plugin.version>
         <shade.plugin.version>3.5.3</shade.plugin.version>
         <enforcer.plugin.version>3.6.3</enforcer.plugin.version>
-        <jacoco.plugin.version>0.8.12</jacoco.plugin.version>
+        <jacoco.plugin.version>0.8.15</jacoco.plugin.version>
     </properties>
 
     <dependencies>
