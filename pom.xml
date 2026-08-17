@@ -53,7 +53,7 @@
 
         <main.class>io.github.jfilak.adt.http2rfc.Application</main.class>
 
-        <javalin.version>7.2.2</javalin.version>
+        <javalin.version>7.2.3</javalin.version>
         <slf4j.version>2.0.13</slf4j.version>
         <logback.version>1.5.33</logback.version>
         <jackson.version>2.21.3</jackson.version>
